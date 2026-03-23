@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Higienização & Detalhes - Renove seus estofados com limpeza profunda, proteção anti-ácaros e secagem rápida.">
+    <title>Higienização & Detalhes | Limpeza de Estofados</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Favicon (Puxa automaticamente a sua logo para a aba do site) -->
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="apple-touch-icon" href="assets/logo.png">
+
+    <!-- EXTREMAMENTE IMPORTANTE: ESPAÇO PARA TRACKING (PIXEL / GTM) -->
+    <!-- Coloque os Scripts de Cabeçalho do Google Tag Manager (GTM) ou do Pixel da Meta (Facebook) imediatamente abaixo dessa linha: -->
+
+</head>
+<body>
+
+    <!-- Top Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <!-- Fallback incase logo isn't in assets yet -->
+                <img src="assets/logo.png" alt="Higienização & Detalhes" onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='flex';">
+                <div id="logo-fallback" class="logo-fallback" style="display:none;">
+                    <i class="fas fa-couch"></i> 
+                    <span>Higienização <span class="highlight-green">& Detalhes</span></span>
+                </div>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#benefits">Diferenciais</a></li>
+                <li><a href="https://www.instagram.com/higienizacaoedetalhes?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" aria-label="Instagram" class="social-icon"><i class="fab fa-instagram" style="font-size: 1.4rem;"></i></a></li>
+                <li><a href="https://wa.me/5511940010656?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20orçamento%20para%20higienização." target="_blank" class="btn btn-primary nav-btn"><i class="fab fa-whatsapp"></i> Orçamento Expresso</a></li>
+            </ul>
+
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <!-- Floating Glass Cards for Premium Feel -->
+        <div class="floating-card glass float-1">
+            <i class="fas fa-shield-virus"></i>
+            <span>100% Anti-ácaro</span>
+        </div>
+        <div class="floating-card glass float-2">
+            <i class="fas fa-clock"></i>
+            <span>Secagem Rápida</span>
+        </div>
+        <div class="floating-card glass float-3" style="top: 15%; right: 8%; animation-delay: 1s;">
+            <i class="fas fa-tint-slash" style="color: var(--color-blue-light);"></i>
+            <span>Impermeabilização Total</span>
+        </div>
+
+        <div class="container hero-content reveal">
+            <span class="badge">Limpeza e Impermeabilização</span>
+            <h1>Devolva o Brilho e o Conforto para seus <span class="highlight-green">Estofados</span></h1>
+            <p><strong>Limpeza Profunda e Impermeabilização</strong> que blinda os tecidos contra líquidos. Eliminamos 99,9% da sujeira, ácaros e odores. Tudo no conforto da sua casa.</p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/5511940010656?text=Olá!%20Gostaria%20de%20agendar%20uma%20higienização." target="_blank" class="btn btn-primary pulse"><i class="fab fa-whatsapp"></i> Agendar pelo WhatsApp</a>
+                <a href="#services" class="btn btn-outline">Ver Serviços</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Nossos Serviços <span class="highlight-blue">Especializados</span></h2>
+                <p>Cuidamos dos detalhes para que seu ambiente fique totalmente limpo e saudável.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 0 (Destaque Impermeabilização) -->
+                <div class="service-card reveal" style="border: 2px solid var(--color-green); position: relative;">
+                    <div class="badge" style="position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: var(--color-green); color: var(--color-navy-dark); margin:0; border:none; z-index: 10;">O Mais Pedido</div>
+                    <div class="icon-box" style="background: var(--color-green); color: var(--color-navy-dark);"><i class="fas fa-tint-slash"></i></div>
+                    <h3>Blindagem / Impermeabilização</h3>
+                    <p>Cria uma película protetora invisível que repele líquidos (água, sucos, vinhos) e aumenta a vida útil do seu tecido.</p>
+                    <a href="https://wa.me/5511940010656?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20a%20Impermeabilização." target="_blank" class="service-link">Garantir Proteção <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Service 1 -->
+                <div class="service-card reveal">
+                    <div class="icon-box"><i class="fas fa-couch"></i></div>
+                    <h3>Sofás</h3>
+                    <p>Remoção de manchas, revitalização de cores e eliminação de odores desagradáveis no seu sofá.</p>
+                    <a href="https://wa.me/5511940010656?text=Olá!%20Gostaria%20de%20um%20orçamento%20para%20meu%20Sofá." target="_blank" class="service-link">Orçamento <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card reveal">
+                    <div class="icon-box"><i class="fas fa-bed"></i></div>
+                    <h3>Colchões</h3>
+                    <p>Diga adeus aos ácaros, poeiras e bactérias que afetam seu sono. Higienização profunda do tecido.</p>
+                    <a href="https://wa.me/5511940010656?text=Olá!%20Gostaria%20de%20um%20orçamento%20para%20meu%20Colchão." target="_blank" class="service-link">Orçamento <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card reveal">
+                    <div class="icon-box"><i class="fas fa-chair"></i></div>
+                    <h3>Cadeiras</h3>
+                    <p>Limpeza detalhada de cadeiras de jantar e escritório, removendo encardidos e renovando o estofado.</p>
+                    <a href="https://wa.me/5511940010656?text=Olá!%20Gostaria%20de%20um%20orçamento%20para%20Cadeiras." target="_blank" class="service-link">Orçamento <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card reveal">
+                    <div class="icon-box"><i class="fas fa-couch" style="transform: scale(0.9);"></i></div>
+                    <h3>Poltronas</h3>
+                    <p>Cuidados especiais para aquela sua poltrona favorita, recuperando o conforto e a higiene original.</p>
+                    <a href="https://wa.me/5511940010656?text=Olá!%20Gostaria%20de%20um%20orçamento%20para%20minha%20Poltrona." target="_blank" class="service-link">Orçamento <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="process-video" class="video-section section-padding bg-light">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Veja Como <span class="highlight-blue">Nós Trabalhamos</span></h2>
+                <p>Nossa extratora de alta potência em ação, removendo anos de sujeira acumulada.</p>
+            </div>
+            
+            <div class="video-wrapper reveal">
+                <!-- Coloque seu vídeo na pasta assets com o nome extratora.mp4 -->
+                <video controls preload="metadata" poster="assets/video-poster.jpg" style="width: 100%; border-radius: 20px; box-shadow: var(--shadow-strong);">
+                    <source src="assets/extratora.mp4" type="video/mp4">
+                    Seu navegador não suporta a tag de vídeo.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before/After Section -->
+    <section id="results" class="results section-padding">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Nossos <span class="highlight-green">Resultados Reais</span></h2>
+                <p>Arraste a barra para os lados e veja a diferença impressionante que a nossa limpeza profunda faz!</p>
+            </div>
+            
+            <div class="results-grid">
+                <!-- Slider 1 -->
+                <div class="comparison-slider reveal">
+                    <img src="assets/depois1.jpg" alt="Depois" class="img-after" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\'><rect width=\'100%\' height=\'100%\' fill=\'%2384cc16\'/><text x=\'50%\' y=\'50%\' font-size=\'24\' font-family=\'sans-serif\' fill=\'%23070e20\' font-weight=\'bold\' text-anchor=\'middle\'>DEPOIS (Cole sua foto: assets/depois1.jpg)</text></svg>'">
+                    <img src="assets/antes1.jpg" alt="Antes" class="img-before" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\'><rect width=\'100%\' height=\'100%\' fill=\'%230a1128\'/><text x=\'50%\' y=\'50%\' font-size=\'24\' font-family=\'sans-serif\' fill=\'white\' font-weight=\'bold\' text-anchor=\'middle\'>ANTES (Cole sua foto: assets/antes1.jpg)</text></svg>'">
+                    <input type="range" min="0" max="100" value="50" class="slider-control" aria-label="Comparar antes e depois" oninput="this.parentElement.style.setProperty('--slider-pos', this.value + '%')">
+                    <div class="slider-thumb"><i class="fas fa-arrows-alt-h" style="color:#0a1128;"></i></div>
+                    <div class="drag-hint">Puxe aqui para comparar <i class="fas fa-hand-pointer"></i></div>
+                </div>
+                <!-- Slider 2 -->
+                <div class="comparison-slider reveal">
+                    <img src="assets/depois2.jpg" alt="Depois" class="img-after" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\'><rect width=\'100%\' height=\'100%\' fill=\'%2384cc16\'/><text x=\'50%\' y=\'50%\' font-size=\'24\' font-family=\'sans-serif\' fill=\'%23070e20\' font-weight=\'bold\' text-anchor=\'middle\'>DEPOIS (Cole sua foto: assets/depois2.jpg)</text></svg>'">
+                    <img src="assets/antes2.jpg" alt="Antes" class="img-before" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\'><rect width=\'100%\' height=\'100%\' fill=\'%230a1128\'/><text x=\'50%\' y=\'50%\' font-size=\'24\' font-family=\'sans-serif\' fill=\'white\' font-weight=\'bold\' text-anchor=\'middle\'>ANTES (Cole sua foto: assets/antes2.jpg)</text></svg>'">
+                    <input type="range" min="0" max="100" value="50" class="slider-control" aria-label="Comparar antes e depois" oninput="this.parentElement.style.setProperty('--slider-pos', this.value + '%')">
+                    <div class="slider-thumb"><i class="fas fa-arrows-alt-h" style="color:#0a1128;"></i></div>
+                    <div class="drag-hint">Puxe aqui para comparar <i class="fas fa-hand-pointer"></i></div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem;" class="reveal">
+                <a href="https://wa.me/5511940010656?text=Olá!%20Adorei%20os%20resultados.%20Gostaria%20de%20um%20orçamento." target="_blank" class="btn btn-primary pulse"><i class="fab fa-whatsapp"></i> Quero o meu assim!</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits section-padding bg-light">
+        <div class="container">
+            <div class="benefits-content reveal">
+                <div class="benefits-image glass">
+                    <!-- Text representation instead of image, or fallback abstract -->
+                    <div class="benefits-placeholder-img">
+                        <h2>Por Que Escolher a <span class="highlight-green">Higienização & Detalhes</span>?</h2>
+                        <ul class="check-list">
+                            <li><i class="fas fa-check-circle text-green"></i> Atendimento em Domicílio</li>
+                            <li><i class="fas fa-check-circle text-green"></i> Produtos Biodegradáveis e Seguros (Pet & Kids)</li>
+                            <li><i class="fas fa-check-circle text-green"></i> Equipe Qualificada e Detalhista</li>
+                            <li><i class="fas fa-check-circle text-green"></i> Resultados Imediatos Comprovados</li>
+                        </ul>
+                        <br>
+                        <a href="https://wa.me/5511940010656" target="_blank" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Fale Conosco Agora</a>
+                    </div>
+                </div>
+                <div class="benefits-text">
+                    <div class="benefit-item reveal">
+                        <div class="b-icon"><i class="fas fa-wind"></i></div>
+                        <div>
+                            <h4>Secagem Rápida</h4>
+                            <p>Utilizamos maquinários extratores de alto poder de sucção, permitindo que seu estofado seja usado horas após o serviço.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item reveal">
+                        <div class="b-icon"><i class="fas fa-microscope"></i></div>
+                        <div>
+                            <h4>Saúde & Bem Estar</h4>
+                            <p>Eliminamos fundos biológicos e micro-organismos prejudiciais à saúde respiratória.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item reveal">
+                        <div class="b-icon"><i class="fas fa-tint-slash"></i></div>
+                        <div>
+                            <h4>Remoção de Manchas</h3>
+                            <p>Técnicas e shampoos focados em devolver a tonalidade original do tecido sempre que possível.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section-padding">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>O Que Nossos <span class="highlight-blue">Clientes Dizem</span></h2>
+                <p>A satisfação de quem já testou e aprovou nossos serviços de higienização de estofados.</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <!-- Depoimento 1 -->
+                <div class="testimonial-card reveal">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Serviço impecável! Meu sofá estava com manchas difíceis e achei que não teria jeito. O resultado foi surpreendente, parece que acabou de sair da loja. Muito obrigado!"</p>
+                    <h4>- Carlos Silva</h4>
+                </div>
+                <!-- Depoimento 2 -->
+                <div class="testimonial-card reveal">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Atendimento atencioso e produtos que deixam um cheirinho de limpeza muito gostoso na casa, sem falar que secou rapidinho. Recomendo de olhos fechados."</p>
+                    <h4>- Amanda Ribeiro</h4>
+                </div>
+                <!-- Depoimento 3 -->
+                <div class="testimonial-card reveal">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Fizeram a higienização dos bancos do meu carro e do colchão. Além da pontualidade, explicaram todo o processo."</p>
+                    <h4>- Ricardo Gomes</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section section-padding bg-light">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Perguntas <span class="highlight-green">Frequentes</span></h2>
+                <p>Tire suas dúvidas e sinta-se seguro(a) para agendar sua higienização.</p>
+            </div>
+            
+            <div class="faq-container reveal">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Quanto tempo leva para o estofado secar? <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Graças ao nosso equipamento extrator de alto vácuo, o processo de secagem é muito rápido. Geralmente, seu estofado está pronto para uso entre 3 a 6 horas após a conclusão do serviço (dependendo da ventilação natural do ambiente).</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Os produtos usados são seguros para Pets e Bebês? <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim, completamente. Utilizamos shampoo bactericida biodegradável de pH equilibrado. É 100% seguro para toda a sua família, incluindo crianças pequenas e animais de estimação, pois não deixa resíduos tóxicos.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        A higienização remove manchas antigas e odores de urina? <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nossos tratamentos eliminam até 99,9% dos odores biológicos (urina, suor). Sobre as manchas: removemos a vasta maioria delas. Apenas algumas manchas muito antigas que já descoloriram a fibra do tecido podem não sair completamente, mas serão muito atenuadas devolvendo o aspecto de limpo.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Qual é a validade da impermeabilização? <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A película criada na impermeabilização tem validade média de 1 ano, variando de acordo com o atrito e uso contínuo do móvel. Ela blinda as fibras e evita que líquidos penetrem no tecido imediatamente.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <h3>Higienização <span class="highlight-green">& Detalhes</span></h3>
+                <p>Nossa missão é transformar ambientes através do cuidado meticuloso e da limpeza profunda dos estofados. Garantimos sua satisfação.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#services">Serviços</a></li>
+                    <li><a href="#benefits">Vantagens</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contato e Redes</h4>
+                <ul>
+                    <li><a href="https://wa.me/5511940010656" target="_blank"><i class="fab fa-whatsapp"></i> (11) 94001-0656</a></li>
+                    <li><a href="https://www.instagram.com/higienizacaoedetalhes?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank"><i class="fab fa-instagram"></i> @higienizacaoedetalhes</a></li>
+                    <li><a href="https://maps.app.goo.gl/6UG4DHuZQLr4oT947" target="_blank"><i class="fas fa-map-marker-alt"></i> Ver localização no Google</a></li>
+                    <li><i class="fas fa-clock"></i> Atendimento: Seg. a Sáb. - 08h às 18h</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Higienização & Detalhes. Todos os direitos reservados. | <a href="politica-de-privacidade.html" target="_blank" style="text-decoration: underline;">Política de Privacidade</a></p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/5511940010656?text=Olá!%20Gostaria%20de%20agendar%20uma%20higienização." target="_blank" class="floating-whatsapp" aria-label="Fale conosco no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
